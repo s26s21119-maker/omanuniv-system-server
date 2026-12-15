@@ -12,6 +12,7 @@ import locationRoutes from "./routes/locationRoutes.js";
 import { notFound, errorHandler } from "./middleware/errorHandler.js";
 
 const app = express();
+app.set("trust proxy", 1);
 app.use(helmet());   // adds secure HTTP headers
 
 // Websites allowed to call this API (CLIENT_URL can contain several addresses separated by commas)
